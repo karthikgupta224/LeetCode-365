@@ -10,6 +10,7 @@ solved problems till now 👇
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0009-palindrome-number](https://github.com/karthikgupta224/LeetCode-365/tree/main/0009-palindrome-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/karthikgupta224/LeetCode-365/tree/main/0412-fizz-buzz/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/karthikgupta224/LeetCode-365/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2235-add-two-integers](https://github.com/karthikgupta224/LeetCode-365/tree/main/2235-add-two-integers/) | Easy |
